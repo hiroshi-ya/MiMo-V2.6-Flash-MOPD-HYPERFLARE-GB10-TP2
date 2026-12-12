@@ -39,7 +39,7 @@ Prerequisites:
 
 1. A relatively new pair of `rustc` and `cargo` (if you want to build `flare` from source).
 2. Two DGX Sparks (FE or variants) connected via ConnectX7. For this package, tensor parallel cannot be set to 4; if you need TP=4, you must export your own package (see [Reproduction](#reproduction)).
-3. At least ~170 GiB of available storage space: `flare` needs about 10 GiB to compile, and this package is about 165 GiB.
+3. At least ~180 GiB of available storage space: `flare` needs about 10 GiB to compile, and this package is about 177 GiB.
 4. A way to download large files from huggingface.
 5. Working Nvidia driver (R580 or later) on both nodes.
 
