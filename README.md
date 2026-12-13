@@ -45,7 +45,6 @@ Prerequisites:
 
 ### Package properties
 
-
 | Model                | MiMo-V2.6-Flash-MOPD                |
 | -------------------- | ----------------------------------- |
 | license              | mit                                 |
@@ -57,9 +56,6 @@ Prerequisites:
 | vocabulary           | 152,576                             |
 | cache histories      | continuation state, paged key value |
 | speculation          | widths 1, 8                         |
-
-> [!NOTE]
-> CUDA runtime and NCCL are not required for serving. `flare`'s cross-node parallelism runs directly on RoCE.
 
 ### Obtain `flare`
 
